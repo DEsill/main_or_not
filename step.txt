@@ -5,5 +5,3 @@ git commit -m "first commit"        # Commit
 git branch -M main                  # Rename branch to main
 git remote add origin https://...   # Link to GitHub
 git push -u origin main             # Push
-
-git checkout -b develop
