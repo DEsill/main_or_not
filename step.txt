@@ -1,0 +1,7 @@
+echo "# main_or_not" >> README.md  # Creates a README file
+git init                            # Initialize git
+git add README.md                   # Stage it
+git commit -m "first commit"        # Commit
+git branch -M main                  # Rename branch to main
+git remote add origin https://...   # Link to GitHub
+git push -u origin main             # Push
